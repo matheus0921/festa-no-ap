@@ -1,7 +1,12 @@
 nome = input('Digite seu nome:')
-idade = int(input('Digite sua idade>'))
+idade = int(input('Digite sua idade:'))
+sexo =  input('digite seu sexo:')
+altura =float( input('Digite sua altura>'))
 
-if idade < 18:
-	   print('Nao pode entrar!')
+podeEntrar = idade >= 18 and altura  >=1.70
+
+if podeEntrar:
+ 	 print('Nao pode entrar')
 else:
-	  print('Pode entrar.')
+	print('Pode entrar')
+
