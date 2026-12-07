@@ -3,15 +3,19 @@ idade = int(input('Digite sua idade:'))
 sexo =  input('digite 1 para masculino e 2 para feminino:')
 altura =float( input('Digite sua altura:'))
 
-ehHomem=sexo==1
 ehMaior=idade>=18
+ehHomem=sexo==1
 ehAlto=altura>=1.70
 
-naopodeentrar=ehHomem && not ehAlto
-podeEntrar = ehMaior && ehAlto
 
-if podeEntrar:
- 	 print('Nao pode entrar')
+if ehMaior:
+	if ehHomem:
+		if ehAlto:
+ 	 		print('Pode entrar')
+		else:
+			print('homem menor q 170 nao pode entrar')
+	else:
+		print('Pode entar')
 else:
-	print('Pode entrar')
+	print('nao pode entrar')
 
